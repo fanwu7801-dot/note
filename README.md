@@ -77,7 +77,7 @@
 | --- | --- | --- |
 | [架构驱动应用/摩托车VCU架构](架构驱动应用/摩托车VCU架构/) | VCU 入门、分层架构、ASW/RTE/BSW/BSP 关系、交互链路、UDS 协议 | [01_入门.md](架构驱动应用/摩托车VCU架构/01_入门.md)、[02_架构设计.md](架构驱动应用/摩托车VCU架构/02_架构设计.md)、[03_交互.md](架构驱动应用/摩托车VCU架构/03_交互.md)、[04_UDS协议.md](架构驱动应用/摩托车VCU架构/04_UDS协议.md) |
 | [UDS](UDS/) | 嵌入式诊断导学、OBD/UDS 学习主线 | [01_嵌入式诊断导学.md](UDS/01_嵌入式诊断导学.md) |
-| [CAN](CAN/) | CAN 总线通信基础 | [CAN通讯.md](CAN/CAN通讯.md) |
+| [CAN](CAN/) | CAN、ISO-TP 与 UDS | [学习导航](CAN/README.md)、[CAN 通信基础](CAN/00_CAN通讯.md) |
 | [OTA](OTA/) | Bootloader、OTA 原理、Ymodem 升级 | [00_bootloader.md](OTA/00_bootloader.md)、[01_ota_review.md](OTA/01_ota_review.md)、[02_Ymodem.md](OTA/02_Ymodem.md) |
 
 ### 6. 外设、通信与数据通路

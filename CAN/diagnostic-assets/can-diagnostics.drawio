@@ -1,0 +1,479 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" type="device">
+  <diagram id="diagnostic-stack" name="CAN → ISO-TP → UDS：逐层交付完整消息">
+    <mxGraphModel grid="1" gridSize="10" page="1" pageScale="1" pageWidth="1400" pageHeight="890" background="#f8fafc" adaptiveColors="auto">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="p0" parent="1" vertex="1" value="" style="rounded=1;html=1;fillColor=#f8fafc;strokeColor=#f8fafc;strokeWidth=0;">
+          <mxGeometry x="0" y="0" width="1400" height="890" as="geometry" />
+        </mxCell>
+        <mxCell id="p1" parent="1" vertex="1" value="CAN → ISO-TP → UDS：逐层交付完整消息" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=30;fontColor=#19354b;fontStyle=1;align=left;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="48" y="22" width="1304" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="p2" parent="1" vertex="1" value="左侧为 Tester 客户端，右侧为 ECU 服务器；上下行经过相同协议分层" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=19;fontColor=#52677a;fontStyle=0;align=left;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="48" y="76" width="1304" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="p3" parent="1" vertex="1" value="Tester / 诊断客户端" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=25;fontColor=#146c9b;fontStyle=1;align=center;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="70" y="123" width="470" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="p4" parent="1" vertex="1" value="ECU / 诊断服务器" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=25;fontColor=#287451;fontStyle=1;align=center;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="860" y="123" width="470" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="p5" parent="1" vertex="1" value="" style="rounded=1;html=1;fillColor=#edf5fb;strokeColor=#a6c5dc;strokeWidth=2;">
+          <mxGeometry x="70" y="190" width="470" height="136" as="geometry" />
+        </mxCell>
+        <mxCell id="p6" parent="1" vertex="1" value="UDS：发起服务" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=22;fontColor=#19354b;fontStyle=1;align=center;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="80" y="200" width="450" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="p7" parent="1" vertex="1" value="请求 22 F1 A0&#10;匹配响应 SID、DID 和最终结果" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=18;fontColor=#52677a;fontStyle=0;align=center;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="80" y="234" width="450" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="p8" parent="1" vertex="1" value="" style="rounded=1;html=1;fillColor=#e9f3ec;strokeColor=#a6c5dc;strokeWidth=2;">
+          <mxGeometry x="860" y="190" width="470" height="136" as="geometry" />
+        </mxCell>
+        <mxCell id="p9" parent="1" vertex="1" value="UDS：解释与执行" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=22;fontColor=#19354b;fontStyle=1;align=center;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="870" y="200" width="450" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="p10" parent="1" vertex="1" value="检查参数、会话、安全和业务条件&#10;报告 62 F1 A0 + 数据或 7F + SID + NRC" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=18;fontColor=#52677a;fontStyle=0;align=center;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="870" y="234" width="450" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="p11" parent="1" vertex="1" value="" style="rounded=1;html=1;fillColor=#edf5fb;strokeColor=#a6c5dc;strokeWidth=2;">
+          <mxGeometry x="70" y="387" width="470" height="136" as="geometry" />
+        </mxCell>
+        <mxCell id="p12" parent="1" vertex="1" value="ISO-TP：传完整载荷" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=22;fontColor=#19354b;fontStyle=1;align=center;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="80" y="397" width="450" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="p13" parent="1" vertex="1" value="加 PCI；长请求分成 FF / CF&#10;收到长响应时反向发送 FC" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=18;fontColor=#52677a;fontStyle=0;align=center;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="80" y="431" width="450" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="p14" parent="1" vertex="1" value="" style="rounded=1;html=1;fillColor=#e9f3ec;strokeColor=#a6c5dc;strokeWidth=2;">
+          <mxGeometry x="860" y="387" width="470" height="136" as="geometry" />
+        </mxCell>
+        <mxCell id="p15" parent="1" vertex="1" value="ISO-TP：接收与重组" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=22;fontColor=#19354b;fontStyle=1;align=center;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="870" y="397" width="450" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="p16" parent="1" vertex="1" value="管理长度、SN、BS、STmin 和超时&#10;完整载荷交 UDS；FC 不等于服务成功" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=18;fontColor=#52677a;fontStyle=0;align=center;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="870" y="431" width="450" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="p17" parent="1" vertex="1" value="" style="rounded=1;html=1;fillColor=#edf5fb;strokeColor=#a6c5dc;strokeWidth=2;">
+          <mxGeometry x="70" y="584" width="470" height="136" as="geometry" />
+        </mxCell>
+        <mxCell id="p18" parent="1" vertex="1" value="CAN 控制器与收发器" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=22;fontColor=#19354b;fontStyle=1;align=center;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="80" y="594" width="450" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="p19" parent="1" vertex="1" value="请求 ID 0x700，响应 ID 0x708&#10;链路仲裁、CRC、ACK 与差分信号" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=18;fontColor=#52677a;fontStyle=0;align=center;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="80" y="628" width="450" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="p20" parent="1" vertex="1" value="" style="rounded=1;html=1;fillColor=#e9f3ec;strokeColor=#a6c5dc;strokeWidth=2;">
+          <mxGeometry x="860" y="584" width="470" height="136" as="geometry" />
+        </mxCell>
+        <mxCell id="p21" parent="1" vertex="1" value="CAN 控制器与收发器" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=22;fontColor=#19354b;fontStyle=1;align=center;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="870" y="594" width="450" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="p22" parent="1" vertex="1" value="接收链路帧并按配置交付&#10;ACK 不代表 UDS 或执行结果" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=18;fontColor=#52677a;fontStyle=0;align=center;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="870" y="628" width="450" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="p23s0" parent="1" edge="1" style="html=1;strokeColor=#146c9b;strokeWidth=3;endArrow=block;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="305" y="326" as="sourcePoint" />
+            <mxPoint x="305" y="387" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p24s0" parent="1" edge="1" style="html=1;strokeColor=#146c9b;strokeWidth=3;endArrow=block;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="305" y="523" as="sourcePoint" />
+            <mxPoint x="305" y="584" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p25s0" parent="1" edge="1" style="html=1;strokeColor=#287451;strokeWidth=3;endArrow=block;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1095" y="387" as="sourcePoint" />
+            <mxPoint x="1095" y="326" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p26s0" parent="1" edge="1" style="html=1;strokeColor=#287451;strokeWidth=3;endArrow=block;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1095" y="584" as="sourcePoint" />
+            <mxPoint x="1095" y="523" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p27s0" parent="1" edge="1" style="html=1;strokeColor=#146c9b;strokeWidth=3;endArrow=block;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="540" y="635" as="sourcePoint" />
+            <mxPoint x="860" y="635" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p28s0" parent="1" edge="1" style="html=1;strokeColor=#287451;strokeWidth=3;endArrow=block;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="860" y="680" as="sourcePoint" />
+            <mxPoint x="540" y="680" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p29" parent="1" vertex="1" value="共享 CAN 总线" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=22;fontColor=#146c9b;fontStyle=1;align=center;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="555" y="588" width="290" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="p30" parent="1" vertex="1" value="服务语义" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=23;fontColor=#52677a;fontStyle=1;align=center;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="560" y="227" width="280" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="p31" parent="1" vertex="1" value="完整消息" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=23;fontColor=#52677a;fontStyle=1;align=center;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="560" y="425" width="280" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="p32" parent="1" vertex="1" value="" style="rounded=1;html=1;fillColor=#fff4df;strokeColor=#fff4df;strokeWidth=0;">
+          <mxGeometry x="70" y="773" width="1260" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="p33" parent="1" vertex="1" value="CAN ACK ≠ ISO-TP FC ≠ UDS 肯定响应 ≠ 实机功能或升级验收" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=19;fontColor=#19354b;fontStyle=0;align=center;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="82" y="778" width="1236" height="52" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="isotp-sequence" name="ISO-TP：20 字节响应由接收者反向流控">
+    <mxGraphModel grid="1" gridSize="10" page="1" pageScale="1" pageWidth="1400" pageHeight="940" background="#f8fafc" adaptiveColors="auto">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="p0" parent="1" vertex="1" value="" style="rounded=1;html=1;fillColor=#f8fafc;strokeColor=#f8fafc;strokeWidth=0;">
+          <mxGeometry x="0" y="0" width="1400" height="940" as="geometry" />
+        </mxCell>
+        <mxCell id="p1" parent="1" vertex="1" value="ISO-TP：20 字节响应由接收者反向流控" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=30;fontColor=#19354b;fontStyle=1;align=left;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="48" y="22" width="1304" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="p2" parent="1" vertex="1" value="经典 CAN、Normal 寻址；本例 ECU 发长响应，因此 Tester 发 FC" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=19;fontColor=#52677a;fontStyle=0;align=left;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="48" y="76" width="1304" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="p3" parent="1" vertex="1" value="" style="rounded=1;html=1;fillColor=#edf5fb;strokeColor=#a6c5dc;strokeWidth=2;">
+          <mxGeometry x="55" y="135" width="380" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="p4" parent="1" vertex="1" value="Tester" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=22;fontColor=#19354b;fontStyle=1;align=center;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="65" y="145" width="360" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="p5" parent="1" vertex="1" value="请求 0x700 / 接收响应 0x708" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=18;fontColor=#52677a;fontStyle=0;align=center;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="65" y="179" width="360" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="p6" parent="1" vertex="1" value="" style="rounded=1;html=1;fillColor=#e9f3ec;strokeColor=#a6c5dc;strokeWidth=2;">
+          <mxGeometry x="965" y="135" width="380" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="p7" parent="1" vertex="1" value="ECU" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=22;fontColor=#19354b;fontStyle=1;align=center;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="975" y="145" width="360" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="p8" parent="1" vertex="1" value="接收 0x700 / 响应 0x708" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=18;fontColor=#52677a;fontStyle=0;align=center;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="975" y="179" width="360" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="p9s0" parent="1" edge="1" style="html=1;strokeColor=#a4b6c4;strokeWidth=2;endArrow=none;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="245" y="235" as="sourcePoint" />
+            <mxPoint x="245" y="791" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p10s0" parent="1" edge="1" style="html=1;strokeColor=#a4b6c4;strokeWidth=2;endArrow=none;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1155" y="235" as="sourcePoint" />
+            <mxPoint x="1155" y="791" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p11" parent="1" vertex="1" value="请求 SF：03 22 F1 90 AA AA AA AA" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=22;fontColor=#146c9b;fontStyle=1;align=center;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="350" y="268" width="700" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="p12s0" parent="1" edge="1" style="html=1;strokeColor=#146c9b;strokeWidth=3;endArrow=block;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="245" y="315" as="sourcePoint" />
+            <mxPoint x="1155" y="315" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p13" parent="1" vertex="1" value="响应 FF：10 14 62 F1 90 31 32 33" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=22;fontColor=#287451;fontStyle=1;align=center;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="350" y="375" width="700" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="p14s0" parent="1" edge="1" style="html=1;strokeColor=#287451;strokeWidth=3;endArrow=block;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1155" y="422" as="sourcePoint" />
+            <mxPoint x="245" y="422" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p15" parent="1" vertex="1" value="FC：30 02 05 AA AA AA AA AA" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=22;fontColor=#a36a10;fontStyle=1;align=center;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="350" y="482" width="700" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="p16s0" parent="1" edge="1" style="html=1;strokeColor=#a36a10;strokeWidth=3;endArrow=block;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="245" y="529" as="sourcePoint" />
+            <mxPoint x="1155" y="529" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p17" parent="1" vertex="1" value="CF SN=1：21 34 35 36 37 38 39 30" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=22;fontColor=#287451;fontStyle=1;align=center;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="350" y="589" width="700" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="p18s0" parent="1" edge="1" style="html=1;strokeColor=#287451;strokeWidth=3;endArrow=block;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1155" y="636" as="sourcePoint" />
+            <mxPoint x="245" y="636" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p19" parent="1" vertex="1" value="CF SN=2：22 31 32 33 34 35 36 37" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=22;fontColor=#287451;fontStyle=1;align=center;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="350" y="696" width="700" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="p20s0" parent="1" edge="1" style="html=1;strokeColor=#287451;strokeWidth=3;endArrow=block;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1155" y="743" as="sourcePoint" />
+            <mxPoint x="245" y="743" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p21" parent="1" vertex="1" value="" style="rounded=1;html=1;fillColor=#e9f3ec;strokeColor=#e9f3ec;strokeWidth=0;">
+          <mxGeometry x="70" y="813" width="1260" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="p22" parent="1" vertex="1" value="FF 带 6 字节，两个 CF 各带 7 字节：6 + 7 + 7 = 20" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=19;fontColor=#19354b;fontStyle=0;align=center;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="82" y="818" width="1236" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="p23" parent="1" vertex="1" value="" style="rounded=1;html=1;fillColor=#fff4df;strokeColor=#fff4df;strokeWidth=0;">
+          <mxGeometry x="70" y="875" width="1260" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="p24" parent="1" vertex="1" value="FC：BS=2，STmin=5 ms；本例两个 CF 已传完，无需追加 FC。" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=19;fontColor=#19354b;fontStyle=0;align=center;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="82" y="880" width="1236" height="40" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="uds-response-timing" name="UDS 响应等待：先等结果，0x78 后继续等">
+    <mxGraphModel grid="1" gridSize="10" page="1" pageScale="1" pageWidth="1400" pageHeight="900" background="#f8fafc" adaptiveColors="auto">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="p0" parent="1" vertex="1" value="" style="rounded=1;html=1;fillColor=#f8fafc;strokeColor=#f8fafc;strokeWidth=0;">
+          <mxGeometry x="0" y="0" width="1400" height="900" as="geometry" />
+        </mxCell>
+        <mxCell id="p1" parent="1" vertex="1" value="UDS 响应等待：先等结果，0x78 后继续等" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=30;fontColor=#19354b;fontStyle=1;align=left;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="48" y="22" width="1304" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="p2" parent="1" vertex="1" value="概念时序，不按真实时间比例；示例 P2Server_max=50 ms、P2*Server_max=5000 ms" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=19;fontColor=#52677a;fontStyle=0;align=left;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="48" y="76" width="1304" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="p3" parent="1" vertex="1" value="" style="rounded=1;html=1;fillColor=#edf5fb;strokeColor=#a6c5dc;strokeWidth=2;">
+          <mxGeometry x="55" y="135" width="380" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="p4" parent="1" vertex="1" value="Tester" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=22;fontColor=#19354b;fontStyle=1;align=center;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="65" y="145" width="360" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="p5" parent="1" vertex="1" value="发送请求并管理客户端等待" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=18;fontColor=#52677a;fontStyle=0;align=center;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="65" y="179" width="360" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="p6" parent="1" vertex="1" value="" style="rounded=1;html=1;fillColor=#e9f3ec;strokeColor=#a6c5dc;strokeWidth=2;">
+          <mxGeometry x="965" y="135" width="380" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="p7" parent="1" vertex="1" value="ECU / UDS Server" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=22;fontColor=#19354b;fontStyle=1;align=center;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="975" y="145" width="360" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="p8" parent="1" vertex="1" value="执行一个耗时的教学例程" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=18;fontColor=#52677a;fontStyle=0;align=center;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="975" y="179" width="360" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="p9s0" parent="1" edge="1" style="html=1;strokeColor=#a4b6c4;strokeWidth=2;endArrow=none;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="245" y="235" as="sourcePoint" />
+            <mxPoint x="245" y="640" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p10s0" parent="1" edge="1" style="html=1;strokeColor=#a4b6c4;strokeWidth=2;endArrow=none;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1155" y="235" as="sourcePoint" />
+            <mxPoint x="1155" y="640" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p11" parent="1" vertex="1" value="t≈0 ms：31 01 02 00" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=22;fontColor=#146c9b;fontStyle=1;align=center;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="350" y="267" width="700" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="p12s0" parent="1" edge="1" style="html=1;strokeColor=#146c9b;strokeWidth=3;endArrow=block;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="245" y="315" as="sourcePoint" />
+            <mxPoint x="1155" y="315" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p13" parent="1" vertex="1" value="t≈40 ms：7F 31 78，仍在处理" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=22;fontColor=#a36a10;fontStyle=1;align=center;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="350" y="407" width="700" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="p14s0" parent="1" edge="1" style="html=1;strokeColor=#a36a10;strokeWidth=3;endArrow=block;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1155" y="455" as="sourcePoint" />
+            <mxPoint x="245" y="455" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p15" parent="1" vertex="1" value="t≈200 ms：71 01 02 00 00，最终响应" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=22;fontColor=#287451;fontStyle=1;align=center;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="350" y="547" width="700" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="p16s0" parent="1" edge="1" style="html=1;strokeColor=#287451;strokeWidth=3;endArrow=block;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1155" y="595" as="sourcePoint" />
+            <mxPoint x="245" y="595" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p17" parent="1" vertex="1" value="普通等待" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=20;fontColor=#146c9b;fontStyle=1;align=center;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="55" y="347" width="175" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="p18" parent="1" vertex="1" value="0x78 后等待" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=20;fontColor=#a36a10;fontStyle=1;align=center;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="55" y="491" width="175" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="p19" parent="1" vertex="1" value="" style="rounded=1;html=1;fillColor=#e9f3ec;strokeColor=#e9f3ec;strokeWidth=0;">
+          <mxGeometry x="70" y="671" width="1260" height="57" as="geometry" />
+        </mxCell>
+        <mxCell id="p20" parent="1" vertex="1" value="50 03 00 32 01 F4：P2=50×1 ms；P2*=500×10 ms=5000 ms" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=19;fontColor=#19354b;fontStyle=0;align=center;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="82" y="676" width="1236" height="47" as="geometry" />
+        </mxCell>
+        <mxCell id="p21" parent="1" vertex="1" value="" style="rounded=1;html=1;fillColor=#fff4df;strokeColor=#fff4df;strokeWidth=0;">
+          <mxGeometry x="70" y="742" width="1260" height="57" as="geometry" />
+        </mxCell>
+        <mxCell id="p22" parent="1" vertex="1" value="S3 是会话活动超时；N_Bs / N_Cr 是传输进度超时，三者不可互换。" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=19;fontColor=#19354b;fontStyle=0;align=center;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="82" y="747" width="1236" height="47" as="geometry" />
+        </mxCell>
+        <mxCell id="p23" parent="1" vertex="1" value="完整长响应还受 ISO-TP 传输计时约束；客户端可另外设置总等待上限。" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=19;fontColor=#52677a;fontStyle=0;align=center;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="70" y="817" width="1260" height="36" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="uds-flash-flow" name="UDS 刷写：传输结束以后，还要验证和启动">
+    <mxGraphModel grid="1" gridSize="10" page="1" pageScale="1" pageWidth="1400" pageHeight="1060" background="#f8fafc" adaptiveColors="auto">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="p0" parent="1" vertex="1" value="" style="rounded=1;html=1;fillColor=#f8fafc;strokeColor=#f8fafc;strokeWidth=0;">
+          <mxGeometry x="0" y="0" width="1400" height="1060" as="geometry" />
+        </mxCell>
+        <mxCell id="p1" parent="1" vertex="1" value="UDS 刷写：传输结束以后，还要验证和启动" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=30;fontColor=#19354b;fontStyle=1;align=left;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="48" y="22" width="1304" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="p2" parent="1" vertex="1" value="通用阶段示意；会话、安全、擦除顺序、RID 与激活方式均以项目规范为准" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=19;fontColor=#52677a;fontStyle=0;align=left;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="48" y="76" width="1304" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="p3" parent="1" vertex="1" value="" style="rounded=1;html=1;fillColor=#edf5fb;strokeColor=#a6c5dc;strokeWidth=2;">
+          <mxGeometry x="70" y="135" width="760" height="94" as="geometry" />
+        </mxCell>
+        <mxCell id="p4" parent="1" vertex="1" value="确认目标与镜像" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=22;fontColor=#19354b;fontStyle=1;align=center;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="80" y="145" width="740" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="p5" parent="1" vertex="1" value="身份 / 硬件 / 电源 / 车辆条件" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=18;fontColor=#52677a;fontStyle=0;align=center;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="80" y="179" width="740" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="p6s0" parent="1" edge="1" style="html=1;strokeColor=#146c9b;strokeWidth=3;endArrow=block;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="450" y="229" as="sourcePoint" />
+            <mxPoint x="450" y="250" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p7" parent="1" vertex="1" value="" style="rounded=1;html=1;fillColor=#edf5fb;strokeColor=#a6c5dc;strokeWidth=2;">
+          <mxGeometry x="70" y="250" width="760" height="94" as="geometry" />
+        </mxCell>
+        <mxCell id="p8" parent="1" vertex="1" value="编程准备与存储准备" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=22;fontColor=#19354b;fontStyle=1;align=center;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="80" y="260" width="740" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="p9" parent="1" vertex="1" value="会话、安全许可、擦除或暂存策略" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=18;fontColor=#52677a;fontStyle=0;align=center;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="80" y="294" width="740" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="p10s0" parent="1" edge="1" style="html=1;strokeColor=#146c9b;strokeWidth=3;endArrow=block;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="450" y="344" as="sourcePoint" />
+            <mxPoint x="450" y="365" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p11" parent="1" vertex="1" value="" style="rounded=1;html=1;fillColor=#edf5fb;strokeColor=#a6c5dc;strokeWidth=2;">
+          <mxGeometry x="70" y="365" width="760" height="94" as="geometry" />
+        </mxCell>
+        <mxCell id="p12" parent="1" vertex="1" value="34 → 74：下载协商" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=22;fontColor=#19354b;fontStyle=1;align=center;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="80" y="375" width="740" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="p13" parent="1" vertex="1" value="检查地址与长度，协商最大 UDS 块长" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=18;fontColor=#52677a;fontStyle=0;align=center;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="80" y="409" width="740" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="p14s0" parent="1" edge="1" style="html=1;strokeColor=#146c9b;strokeWidth=3;endArrow=block;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="450" y="459" as="sourcePoint" />
+            <mxPoint x="450" y="480" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p15" parent="1" vertex="1" value="" style="rounded=1;html=1;fillColor=#edf5fb;strokeColor=#a6c5dc;strokeWidth=2;">
+          <mxGeometry x="70" y="480" width="760" height="94" as="geometry" />
+        </mxCell>
+        <mxCell id="p16" parent="1" vertex="1" value="36 → 76：逐块传输" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=22;fontColor=#19354b;fontStyle=1;align=center;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="80" y="490" width="740" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="p17" parent="1" vertex="1" value="UDS 块计数；每个长请求再由 ISO-TP 分段" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=18;fontColor=#52677a;fontStyle=0;align=center;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="80" y="524" width="740" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="p18s0" parent="1" edge="1" style="html=1;strokeColor=#146c9b;strokeWidth=3;endArrow=block;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="450" y="574" as="sourcePoint" />
+            <mxPoint x="450" y="595" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p19" parent="1" vertex="1" value="" style="rounded=1;html=1;fillColor=#edf5fb;strokeColor=#a6c5dc;strokeWidth=2;">
+          <mxGeometry x="70" y="595" width="760" height="94" as="geometry" />
+        </mxCell>
+        <mxCell id="p20" parent="1" vertex="1" value="37 → 77：结束传输" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=22;fontColor=#19354b;fontStyle=1;align=center;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="80" y="605" width="740" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="p21" parent="1" vertex="1" value="只证明此服务的结果，不能单凭它判升级完成" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=18;fontColor=#52677a;fontStyle=0;align=center;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="80" y="639" width="740" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="p22s0" parent="1" edge="1" style="html=1;strokeColor=#146c9b;strokeWidth=3;endArrow=block;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="450" y="689" as="sourcePoint" />
+            <mxPoint x="450" y="710" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p23" parent="1" vertex="1" value="" style="rounded=1;html=1;fillColor=#e9f3ec;strokeColor=#a6c5dc;strokeWidth=2;">
+          <mxGeometry x="70" y="710" width="760" height="94" as="geometry" />
+        </mxCell>
+        <mxCell id="p24" parent="1" vertex="1" value="镜像校验与激活条件" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=22;fontColor=#19354b;fontStyle=1;align=center;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="80" y="720" width="740" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="p25" parent="1" vertex="1" value="完整性 / 依赖 / 签名与提交策略" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=18;fontColor=#52677a;fontStyle=0;align=center;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="80" y="754" width="740" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="p26s0" parent="1" edge="1" style="html=1;strokeColor=#146c9b;strokeWidth=3;endArrow=block;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="450" y="804" as="sourcePoint" />
+            <mxPoint x="450" y="825" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p27" parent="1" vertex="1" value="" style="rounded=1;html=1;fillColor=#e9f3ec;strokeColor=#a6c5dc;strokeWidth=2;">
+          <mxGeometry x="70" y="825" width="760" height="94" as="geometry" />
+        </mxCell>
+        <mxCell id="p28" parent="1" vertex="1" value="复位、重连与启动验收" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=22;fontColor=#19354b;fontStyle=1;align=center;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="80" y="835" width="740" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="p29" parent="1" vertex="1" value="目标版本、启动镜像、关键功能与通信恢复" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=18;fontColor=#52677a;fontStyle=0;align=center;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="80" y="869" width="740" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="p30" parent="1" vertex="1" value="" style="rounded=1;html=1;fillColor=#fff4df;strokeColor=#dcb77a;strokeWidth=2;">
+          <mxGeometry x="920" y="170" width="410" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="p31" parent="1" vertex="1" value="所有阶段都需要错误分支" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=22;fontColor=#19354b;fontStyle=1;align=center;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="930" y="180" width="390" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="p32" parent="1" vertex="1" value="超时、NRC、掉电、取消&#10;记录最后确认完成的阶段&#10;按项目恢复，不盲目推进" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=18;fontColor=#52677a;fontStyle=0;align=center;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="930" y="214" width="390" height="154" as="geometry" />
+        </mxCell>
+        <mxCell id="p33" parent="1" vertex="1" value="" style="rounded=1;html=1;fillColor=#eef0f8;strokeColor=#b4b8d1;strokeWidth=2;">
+          <mxGeometry x="920" y="421" width="410" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="p34" parent="1" vertex="1" value="三个不同的“块”" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=22;fontColor=#19354b;fontStyle=1;align=center;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="930" y="431" width="390" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="p35" parent="1" vertex="1" value="CAN：链路帧&#10;ISO-TP：CF 分块受 BS 管理&#10;UDS：36 块计数与最大块长" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=18;fontColor=#52677a;fontStyle=0;align=center;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="930" y="465" width="390" height="154" as="geometry" />
+        </mxCell>
+        <mxCell id="p36" parent="1" vertex="1" value="" style="rounded=1;html=1;fillColor=#fff4df;strokeColor=#dcb77a;strokeWidth=2;">
+          <mxGeometry x="920" y="672" width="410" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="p37" parent="1" vertex="1" value="证据边界" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=22;fontColor=#19354b;fontStyle=1;align=center;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="930" y="682" width="390" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="p38" parent="1" vertex="1" value="76 不是镜像验证结果&#10;77 不是启动成功证据&#10;CRC 不是来源认证" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=18;fontColor=#52677a;fontStyle=0;align=center;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="930" y="716" width="390" height="154" as="geometry" />
+        </mxCell>
+        <mxCell id="p39" parent="1" vertex="1" value="" style="rounded=1;html=1;fillColor=#fff4df;strokeColor=#fff4df;strokeWidth=0;">
+          <mxGeometry x="70" y="979" width="1260" height="57" as="geometry" />
+        </mxCell>
+        <mxCell id="p40" parent="1" vertex="1" value="本图不指定 Flash 地址、擦除 RID 或安全算法，也未对真实 ECU 执行刷写。" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=19;fontColor=#19354b;fontStyle=0;align=center;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="82" y="984" width="1236" height="47" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

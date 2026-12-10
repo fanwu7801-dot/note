@@ -1,0 +1,166 @@
+{
+  "type": "shapes",
+  "output": {
+    "format": "png",
+    "canvas": "svg",
+    "dpi": 160,
+    "theme": {
+      "bgcolor": "#ffffff",
+      "color": "#1f2937",
+      "unit": 3.0,
+      "fontsize": 13,
+      "font": "Microsoft YaHei,SimHei,DengXian,SimSun"
+    }
+  },
+  "items": [
+    {
+      "kind": "rect",
+      "xy": [0.2, 0.2],
+      "w": 15.0,
+      "h": 8.0,
+      "fill": "#ffffff",
+      "color": "#d1d5db",
+      "lw": 1.2,
+      "cornerradius": 0.12
+    },
+    {
+      "kind": "text",
+      "xy": [0.65, 7.65],
+      "text": "音量在哪一级调整？",
+      "align": ["left", "center"],
+      "fontsize": 18,
+      "font": "Microsoft YaHei,SimHei,DengXian,SimSun",
+      "color": "#111827"
+    },
+    {
+      "kind": "text",
+      "xy": [0.65, 7.1],
+      "text": "I²S 负责传数据；数字音量和模拟功放增益由不同环节控制。",
+      "align": ["left", "center"],
+      "fontsize": 11,
+      "font": "Microsoft YaHei,SimHei,DengXian,SimSun",
+      "color": "#4b5563"
+    },
+    {
+      "kind": "rect",
+      "xy": [0.7, 4.85],
+      "w": 2.4,
+      "h": 1.1,
+      "label": "PCM 采样值\nx[n]",
+      "fill": "#dbeafe",
+      "color": "#2563eb",
+      "lw": 1.4,
+      "fontsize": 12
+    },
+    {
+      "kind": "rect",
+      "xy": [3.45, 4.85],
+      "w": 2.65,
+      "h": 1.1,
+      "label": "软件音量\ny[n] = x[n] × g",
+      "fill": "#ede9fe",
+      "color": "#7c3aed",
+      "lw": 1.4,
+      "fontsize": 11
+    },
+    {
+      "kind": "rect",
+      "xy": [6.45, 4.85],
+      "w": 2.5,
+      "h": 1.1,
+      "label": "Codec / DAC\n数字值转成电压",
+      "fill": "#fef3c7",
+      "color": "#d97706",
+      "lw": 1.4,
+      "fontsize": 11
+    },
+    {
+      "kind": "rect",
+      "xy": [9.3, 4.85],
+      "w": 2.7,
+      "h": 1.1,
+      "label": "功率放大器\n提高输出驱动能力",
+      "fill": "#fee2e2",
+      "color": "#dc2626",
+      "lw": 1.4,
+      "fontsize": 11
+    },
+    {
+      "kind": "rect",
+      "xy": [12.35, 4.85],
+      "w": 2.55,
+      "h": 1.1,
+      "label": "喇叭\n推动空气形成声音",
+      "fill": "#fce7f3",
+      "color": "#db2777",
+      "lw": 1.4,
+      "fontsize": 11
+    },
+    {
+      "kind": "arrow",
+      "points": [[3.1, 5.4], [3.45, 5.4]],
+      "color": "#2563eb",
+      "lw": 1.7
+    },
+    {
+      "kind": "arrow",
+      "points": [[6.1, 5.4], [6.45, 5.4]],
+      "color": "#7c3aed",
+      "lw": 1.7
+    },
+    {
+      "kind": "arrow",
+      "points": [[8.95, 5.4], [9.3, 5.4]],
+      "color": "#d97706",
+      "lw": 1.7
+    },
+    {
+      "kind": "arrow",
+      "points": [[12.0, 5.4], [12.35, 5.4]],
+      "color": "#dc2626",
+      "lw": 1.7
+    },
+    {
+      "kind": "rect",
+      "xy": [0.7, 2.2],
+      "w": 4.4,
+      "h": 1.35,
+      "label": "降低数字音量\ng = 0.5：10,000 变成 5,000\n数字幅度减半，约降低 6 dB",
+      "fill": "#eff6ff",
+      "color": "#60a5fa",
+      "lw": 1.2,
+      "fontsize": 10.5
+    },
+    {
+      "kind": "rect",
+      "xy": [5.45, 2.2],
+      "w": 4.4,
+      "h": 1.35,
+      "label": "提高数字音量\ng > 1：采样值可能超过范围\n超出范围会削顶，产生失真",
+      "fill": "#fff7ed",
+      "color": "#fb923c",
+      "lw": 1.2,
+      "fontsize": 10.5
+    },
+    {
+      "kind": "rect",
+      "xy": [10.2, 2.2],
+      "w": 4.7,
+      "h": 1.35,
+      "label": "功放调节\n放大模拟电压和电流\n受供电、负载和功率限制",
+      "fill": "#fef2f2",
+      "color": "#f87171",
+      "lw": 1.2,
+      "fontsize": 10.5
+    },
+    {
+      "kind": "text",
+      "xy": [0.7, 1.15],
+      "text": "数字音量只改采样值，不改变采样率和 BCLK。最终响度还受功放、喇叭和听音距离影响。",
+      "align": ["left", "center"],
+      "fontsize": 10,
+      "font": "Microsoft YaHei,SimHei,DengXian,SimSun",
+      "color": "#4b5563"
+    }
+  ]
+}
